@@ -132,6 +132,7 @@ export default function ExpeditionOverview() {
               description={document.description}
               date={document.date}
               image={document.image}
+              images={document.images}
               onClick={() => setSelectedDocument(document)}
             />
           ))}
@@ -200,6 +201,7 @@ export default function ExpeditionOverview() {
           title={selectedDocument.title}
           description={selectedDocument.description}
           fileUrl={selectedDocument.fileUrl}
+          images={selectedDocument.images}
           onClose={() => setSelectedDocument(null)}
         />
       )}

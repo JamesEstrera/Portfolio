@@ -5,6 +5,8 @@ export type DocumentItem = {
   date: string;
   image?: string;
   fileUrl?: string;
+  /** Several pictures in one document (shown as a collage on the card and a slideshow in the viewer). */
+  images?: string[];
 };
 
 export const documents: DocumentItem[] = [
@@ -32,11 +34,10 @@ export const documents: DocumentItem[] = [
     description:
       "My personal journal of the educational tour: what we did, saw and learned at each stop.",
     date: "PERSONAL RECORD",
-    // When your journal is ready, save it in public/documents/journal/
-    // and un-comment the two lines below (change the file name to match):
-    // image: "/documents/journal/journal.jpg",
-    // fileUrl: "/documents/journal/journal.pdf",
-    image: undefined,
-    fileUrl: undefined,
+    images: [
+      "/documents/journal/journal-1.jpg",
+      "/documents/journal/journal-2.jpg",
+      "/documents/journal/journal-3.jpg",
+    ],
   },
 ];
